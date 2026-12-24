@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Description": "Keeps Steam's keyboard inside the screen it opens on",
+        "EnabledByDefault": true,
+        "Id": "armada-steam-keyboard",
+        "Name": "Steam Keyboard Placement"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

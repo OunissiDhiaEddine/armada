@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Steam Keyboard
+Exec=plasma-keyboard --steam
+Type=Application
+X-KDE-Wayland-VirtualKeyboard=true
+Icon=steam
+NoDisplay=true
